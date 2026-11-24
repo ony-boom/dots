@@ -15,10 +15,9 @@ do
 done
 
 dconf load / <<'INI'
-# focus follows the mouse like hyprland: hovering a window focuses it (no raise),
-# and moving onto the desktop keeps the last window focused
+# click to focus (hovering a window does not focus it)
 [org/gnome/desktop/wm/preferences]
-focus-mode='sloppy'
+focus-mode='click'
 
 # window management
 [org/gnome/desktop/wm/keybindings]

@@ -2,6 +2,7 @@
 fd = "latest"
 jq = "latest"
 ripgrep = "latest"
+rtk = "latest"
 
 # desktop
 "github:Satty-org/Satty" = "latest"

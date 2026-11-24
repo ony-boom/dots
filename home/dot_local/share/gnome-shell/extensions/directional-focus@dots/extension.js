@@ -48,8 +48,7 @@ function focusNeighbour(dx, dy) {
         return;
     best.activate(global.get_current_time());
 
-    // move the pointer along (unless already over it) so sloppy focus doesn't
-    // hand focus straight back to the window under the cursor
+    // move the pointer along (unless already over it)
     const r = best.get_frame_rect();
     const [px, py] = global.get_pointer();
     if (px < r.x || px >= r.x + r.width || py < r.y || py >= r.y + r.height)
