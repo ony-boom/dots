@@ -2,6 +2,7 @@ return {
 	"gopls",
 	"lua_ls",
 	"ts_ls",
+	"tsc",
 	"cssls",
 	"jsonls",
 	"biome",
