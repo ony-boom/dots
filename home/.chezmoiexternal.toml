@@ -15,3 +15,11 @@
     exact = true
     stripComponents = 1
     refreshPeriod = "168h"
+
+# Android CLI (https://developer.android.com/cli). There's no rpm repo, and the
+# official install.sh only drops this binary into ~/.local/bin, so fetch it directly.
+[".local/bin/android"]
+    type = "file"
+    url = "https://dl.google.com/android/cli/latest/linux_x86_64/android"
+    executable = true
+    refreshPeriod = "168h"
