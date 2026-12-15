@@ -59,7 +59,7 @@ toggle-message-tray=@as []
 control-center=['<Super>comma']
 home=['<Super>e']
 www=['<Super>b']
-custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/terminal/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/launcher/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/clipboard/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/emoji/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/screenshot/']
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/terminal/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/launcher/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/clipboard/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/emoji/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/screenshot/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/claude/']
 
 [org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/terminal]
 name='Terminal'
@@ -85,6 +85,11 @@ command='vicinae vicinae://launch/core/search-emojis'
 name='Satty screenshot'
 binding='<Alt>Print'
 command='{{ .chezmoi.homeDir }}/.local/bin/satty-screenshot'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/claude]
+name='Claude'
+binding='<Super>c'
+command='claude-desktop-unofficial'
 INI
 
 # enable the directional-focus extension by uuid: `gnome-extensions enable`
