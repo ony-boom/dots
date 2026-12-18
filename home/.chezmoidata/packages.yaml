@@ -62,6 +62,7 @@ packages:
       - vicinae
       - netbird
       - netbird-ui
+      - tailscale
       - scrcpy
       # mango session: compositor, screenshots, clipboard, media/volume/brightness keys
       - mangowm

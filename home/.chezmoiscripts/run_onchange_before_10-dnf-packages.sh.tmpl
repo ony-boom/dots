@@ -31,4 +31,7 @@ id -nG "$USER" | grep -qw docker || sudo usermod -aG docker "$USER"
 # netbird: the rpm ships the binary only; the unit comes from `netbird service install`
 [ -f /etc/systemd/system/netbird.service ] || sudo netbird service install
 sudo systemctl enable --now netbird
+
+# tailscale: daemon on boot; run `sudo tailscale up` once to log in
+sudo systemctl enable --now tailscaled
 {{ end -}}
