@@ -86,6 +86,7 @@ packages:
       - firefox-langpacks
   flatpak:
     - com.mattjakeman.ExtensionManager
+    - com.rustdesk.RustDesk
     - com.stremio.Stremio
     - org.gnome.seahorse.Application
     - page.tesk.Refine
